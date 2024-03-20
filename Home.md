@@ -1,1 +1,3 @@
-Welcome to the First-Java-Project wiki!
+Welcome to the Mortgage Calculator wiki!
+
+## Read the next page to understand more about the project 😃

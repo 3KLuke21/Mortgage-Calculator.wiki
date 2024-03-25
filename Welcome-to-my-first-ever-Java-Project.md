@@ -1,9 +1,4 @@
-## Mortgage Calculator
-
-### Overview
-The Mortgage Calculator is a tool designed to help users estimate their monthly mortgage payments based on input parameters such as the loan principal, annual interest rate, and loan period. It provides users with a quick and convenient way to understand the financial implications of taking out a mortgage.
-
-### How It Works
+## How It Works
 The Mortgage Calculator utilizes a standard formula known as the "mortgage payment formula" to calculate the monthly mortgage payment. The formula is derived from the principles of compound interest and amortization.
 
 #### Calculation Formula:
